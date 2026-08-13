@@ -1,0 +1,6 @@
+{
+  "name": "最短路问题",
+  "description": "最短路问题: 一个集成运筹图论模型、SPT树状沙盒、多算法动态松弛演示、负环检测、六大真实案例库、Python代码引擎与AI拓扑诊断的交互式网络优化实验室。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
